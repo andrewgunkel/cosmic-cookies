@@ -1,0 +1,5 @@
+Cosmic Cookies
+
+Pink: #db4a9b
+Peach: #fc8c95
+Teal: #639ca1

@@ -1,0 +1,265 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    width: 100%;
+    margin-left:auto;
+    margin-right: auto;
+    background-color: #222222;
+}
+
+.top-bar {
+    background-color: #222222;
+    padding: 20px;
+    padding-bottom: 0px;
+    display: flex;
+    margin-bottom: 0%;
+    padding-left: 10%;
+}
+
+.top-nav {
+    margin-left: auto;
+    padding-right: 10%;
+}
+
+.logo img {
+    height: 50px;
+}
+
+.hero-wrapper {
+    width: 100%;
+    height: 450px;
+    overflow: hidden;
+}
+
+.hero-wrapper img {
+    width: 100%;       
+    height: auto;
+    display: block;
+}
+
+.top-bar ul li a {
+    color: #db4a9b;
+    font-size: 20px;
+}
+
+.top-bar ul li a:hover {
+    color: #fc8c95;
+    font-size: 20px;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+ul li {
+  float: right;
+}
+
+a {
+      text-decoration: none;
+}
+
+ul li a {
+  display: block;
+  text-align: center;
+  padding: 14px 16px;
+}
+
+.hero-section {
+    background: #DB4A9B;
+    background: linear-gradient(231deg, rgba(219, 74, 155, 1) 0%, #00C4D6 100%);
+    margin-top: 0%;
+    overflow: auto;
+    display: flex;
+    color: white;
+    margin-left: auto;
+    margin-right: auto;
+    padding-top: 30px;
+    justify-content: center;
+     clip-path: polygon(
+        0 10%,
+        100% 0,
+        100% 100%,
+        0 90%
+    );
+}
+
+.left-panel {
+    padding-left: 20%;
+    margin-top: 20px;
+    text-align: right;
+}
+
+.left-panel h1 {
+    font-size: 280%;
+}
+
+.left-panel h1 em {
+    color: #db4a9b;
+    background: white;
+    padding: 3px;
+    padding-left: 160px;
+    padding-right: 10px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    width: 450px;
+}
+
+.hero-button {
+    font-size: 20px;
+    background: #db4a9b;
+    border-radius: 10px;
+    padding: 15px;
+    width: 100%;
+    margin-top: -10px;
+    text-align: center;
+    color: white;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+}
+
+.hero-button:hover {
+    background-color: #fc8c95;
+    color: white;
+}
+
+.why-choose-us {
+    background-color: white;
+    margin-top: 0%;
+    padding-left: 20%;
+    padding-right: 20%;
+    text-align: center;
+    color: #222222;
+    padding-top: 10px;
+    padding-bottom: 40px;
+    position: relative;
+     clip-path: polygon(
+        0 0,
+        100% 0,
+        100% 90%,
+        0 100%
+    );
+    height: 320px;
+}
+
+.why-choose-us h2 {
+    color: #db4a9b;
+}
+
+h2 {
+    font-size: 200%;
+    text-align: center;
+}
+
+.points {
+    display: flex;
+}
+
+.point {
+    width: 200px;
+    height: 180px;
+    background-color: white;
+    margin-left: 10px;
+    margin-right: 10px;
+    color: #222222;
+    padding-left: 30px;
+    padding-right: 30px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+}
+
+.testimonial {
+    color: white;
+    margin-top: 0%;
+    padding-left: 20%;
+    padding-right: 20%;
+    padding-top: 20px;
+    background: #DB4A9B;
+    background: linear-gradient(23deg, rgba(219, 74, 155, 1) 0%, rgba(0, 196, 214, 1) 100%);
+    padding-bottom: 60px;
+    position: relative;
+     clip-path: polygon(
+        0 0,
+        100% 10%,
+        100% 90%,
+        0 100%
+    );
+
+}
+
+.main-quote {
+    padding: 20px;
+    background-color: white;
+    color: #DB4A9B;
+    font-size: 130%;
+    text-align: center;
+    border-radius: 10px;
+    clip-path: polygon(
+        0 0,
+        100% 0,
+        100% 90%,
+        0 100%
+    );
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;}
+
+.quote-source {
+    text-align: right;
+    padding-right: 10%;
+    font-size: 130%;
+}
+
+.cta {
+    background-color: #DB4A9B;
+    margin-top: -80px;
+    padding-top: 80px;
+    color: white;
+    padding-left: 20%;
+    padding-right: 20%;
+
+}
+
+.call-to-action {
+    display: flex;
+    justify-content: center;
+    font-size: 180%;
+    height: 200px;
+    padding: 30px;
+    
+}
+
+.cta-button {
+    background-color: white;
+    display: flex;
+    width: 300px;
+    height: 60px;
+    margin: 10px;
+    margin-top: 30px;
+    border-radius: 10px;
+    color: #DB4A9B;
+    padding: 10px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+
+.cta-button:hover {
+    background-color: #fc8c95;
+    color: white;
+}
+
+.cta-text {
+    width: 400px;
+    margin: 10px;
+}
+
+footer {
+    background-color: #222222;
+    padding: 40px;
+    color: #DB4A9B;
+    padding-left: 20%;
+    padding-right: 20%;
+    text-align: center;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+}
